@@ -1,0 +1,8 @@
+[package]
+name = "consensus-kernal"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+autodiff-nd = { git = "https://github.com/ArunBabu98/autodiff-nd" }
+rand = "0.10.1"
